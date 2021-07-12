@@ -1,6 +1,9 @@
 **Date/Location:** 11 July, 2021 on Zoom
+
 **Meeting Attendees:** Akif Yaseen Karim, Adiba Haque, Sanjida Islam, Rahnuma Alam, Al Shahrior.
+
 **Start Time:** 8.30pm.
+
 **End Time:** 9.30pm.
 
 ***
