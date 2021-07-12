@@ -17,7 +17,8 @@
 # Next Actions
 
 * Research about at least two coding standards.
-* Do literature review
-* Look at examples of other similar projects
-* Learn more about the programming language and frameworks
+* Do literature review -> Adiba Haque, Sanjida Islam
+* Look at examples of other similar projects -> Rahnuma Alam, Al Shahrior
+* Learn more about the programming language and frameworks -> Akif Yaseen Karim
+
 ***
