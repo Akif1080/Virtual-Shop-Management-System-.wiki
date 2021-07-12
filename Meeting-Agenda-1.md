@@ -1,4 +1,4 @@
-**Meeting Agenda Date/Location:** 11 July, 2021
+**Meeting Agenda Date/Location:** 11 July, 2021 via Zoom
 
 **Meeting Attendees:** Akif Yaseen Karim, Adiba Haque, Sanjida Islam, Rahnuma Alam, Al Shahrior.
 
