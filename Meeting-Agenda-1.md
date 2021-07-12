@@ -1,10 +1,15 @@
-Meeting Agenda Date/Location: 11 July, 2021
-Meeting start time: 8:30pm
+**Meeting Agenda Date/Location:** 11 July, 2021
+
+**Meeting start time:** 8:30pm
+
+***
 
 # Information Updates/Reminders
 
 * The next 6-8 weeks, we are going to work on a Virtual Super-Shop Management System.
 * Everyone should be able to use git, github wiki’s, Trello, Slack. Everything has already been setup. SRS has also been uploaded.
+
+***
 
 
 # Decisions Needed
@@ -13,6 +18,8 @@ Meeting start time: 8:30pm
   * So, far we’ve decided to go with php, JavaScript and css. But we still need to study more and look for alternatives.
 * Decision about the frameworks that the team will use in the project.
   * We’re going to go with Laravel.
+
+***
 
 
 # General Items
