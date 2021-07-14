@@ -205,7 +205,7 @@ Confirmation
 •	Customer has to click on “Deliveryman Details” to know about deliveryman’s details. There the customer will get to know the name and phone number of the deliveryman and will also get to contact the deliveryman if needed.
 •	Deliveryman has to click on “Customer Details” to know about customer’s details. There the deliveryman will get to know the customer’s name, address, phone number and will also get to contact the customer if needed. This is especially necessary as the deliveryman will be able to determine whether the location is suitable for them or not.
 
-3.2 Non Functional Requirements
+* 3.2 Non Functional Requirements
 Performance Requirements:
 •	Response time should not be too long and it should be as short as possible. Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 •	The website should allow a lot of people to use it at a time. 
