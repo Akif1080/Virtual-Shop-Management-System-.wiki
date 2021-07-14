@@ -3,11 +3,11 @@ Software Requirements Specification
                        Virtual Shop
 
 Prepared by                                                Submitted to
-Akif Yaseen Karim – 1721349642                                          Md. Musfique Anwar
-Al shahoriar - 1813199642
-Raahnuma Aam - 1821717042
-Sanjida Islam – 1821911042
-Adiba Haque - 1821918642
+1. Akif Yaseen Karim – 1721349642                                          Md. Musfique Anwar
+2. Al shahoriar - 1813199642
+3. Raahnuma Aam - 1821717042
+4. Sanjida Islam – 1821911042
+5. Adiba Haque - 1821918642
 
 Section-03
 Group- 08
