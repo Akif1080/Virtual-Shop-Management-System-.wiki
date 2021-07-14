@@ -106,7 +106,7 @@ Goals:
 
 
 
-* Chapter - 2
+# Chapter - 2
 Overall Description
 We are going to build a web application which will allow customers to buy their necessary products from home and will allow owners (sellers/providers) to sell their products. Thus it will be a common platform for service takers and service providers through which both of them can be benefited. This web application’s features will make ordering easier and also it will make it systematic and secured. 
 2.1 User Classes and Characteristics
