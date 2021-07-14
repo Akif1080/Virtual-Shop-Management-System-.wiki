@@ -44,15 +44,16 @@ Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Revision	Date	Author	Description 
 
-1		Akif Yaseen Karim- 1721349642                                          	
-2		Al shahoriar - 1813199642
-	
-3		Raahnuma Aam - 1821717042
-	
-4		Sanjida Islam – 1821911042
-	
-5		Adiba Haque - 1821918642	
-
+1. Akif Yaseen Karim(1721349642) – 1.1, 1.2, 1.3, 3.1(NO 1 &2)  
+Date: 03.07.2021 & 05.07.2021
+2. Al shahoriar(1813199642) – 2.1, 2.2, 3.1(No 3 & 4)
+Date: 04.07.2021 & 05.07.2021
+3. Raahnuma Aam(1821717042) – 2.3, 2.5, 3.1(No 5,6 & 7)
+Date: 04.07.2021 & 05.07.2021
+4. Sanjida Islam(1821911042) – 3.2, 2.4, 3.1(No 8 & 9)
+Date: 05.07.2021 & 06.07.2021
+5. Adiba Haque(1821918642) – 1.4, 1.5, 3.1(No 10 &11)
+Date: 05.07.2021 & 06.07.2021
 
 
 
@@ -66,18 +67,19 @@ Modern era is the era of technology. Here everything is becoming technology base
 * 1.1 Purpose
 This Virtual Super Shop Management System (VSMS) is built on the idea of customers placing supermarket orders with providers. This web application can connect customers and owners (sellers) on a broad platform with a less hassle and thus customers can buy their necessary products from the comfort of their own homes, saving time and making life easier and at the same place owners (sellers/providers) can also continue their business smoothly at any given situation rather it be pandemic or anything. The purpose of this VSMS is to create a web application through which customers, owners and deliverymen can create their own profile to order and deliver products; customers can see product categories, opening and closing time of the shop, can choose payment method, can cancel orders and also can rate the shop and deliverymen; owners can see availability of any products, can modify the shop anytime, can see orders; deliverymen can accept or cancel orders easily and many more. Moreover the purpose is to create a platform which will make virtual shopping easier and systematic. Customers can get a variety of options before ordering a product. Also owners (sellers/providers) will also be able continue their business with approximately more sales through this web application. As a result, owners (sellers/providers) will be able to reach a larger number of customers, and customers will be able to access a large number of stores from anywhere using this platform.
 * 1.2 Intended Audience
-•	Consumers
-•	Shop owners/Suppliers
-•	Deliverymen
+* Developers
+• Project Testers
+• Marketing Department
 
 * 1.3 Intended Use
-This VSMS has a pretty broad audience as it will connect many departments of the E-Commerce sector.
-• Consumers:
-Firstly, we have the consumers, people who are going to be purchasing the various products that will be available. The VSMS allows consumers to purchase products from the convenience of their homes. This is especially useful for people who are reluctant to step out of their houses during the pandemic.
-• Shop owners/Suppliers:
-Next, we have the suppliers/shop owners, these are the people who already own physical shops, and are planning to extend their reach to a wider audience by using our system. These owners will create a supplier profile and will be able to sell their products through the VSMS. This is extremely beneficial for owners who only want to maintain their businesses virtually and will allow them to save a lot of costs.
-• Deliverymen:
-We have also created a profile option for Deliverymen. Deliverymen will be able to keep account of all the products that they need to deliver and all the necessary customer information.  
+
+• Developers:
+This SRS can be used by the developers. This SRS will help the developers to understand the overall project easily since this SRS gives a proper overview of the entire project. Developers also can understand in which part they should focus more, developers can also improve any part if needed. Also through this SRS, developers can easily understand the features which will help them to find out possible ways to modify any feature or to add new features to upgrade the project.
+• Project Testers:
+Testers can use this SRS to test the software as per requirements. Since this SRS is an overview of the entire project, so it will make the testing more organized and testers can easily get the idea where to look and what error or bug they should be looking for.
+• Marketing Department:
+Marketing departments promote projects. So they need to have knowledge about the project they are about to promote. Through SRS, the marketing department will be able to have an overview of the project which will eventually help them to promote the project. They will know the features of this project and how this features will help the clients or users.
+
 * 1.4 Product Scope 
 This Virtual Shop Management System (VSMS) application is basically made so that people can shop their necessary products online from home. It is a platform that allows diverse products to sell more effectively. People will not need to step out from their homes to get products amidst this pandemic. Features of this application will ease up virtual shopping. 
 Benefits of this web application:
