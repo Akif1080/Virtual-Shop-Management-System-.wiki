@@ -36,4 +36,4 @@
 * Look more into coding standards and come to a decision.
 * Adiba Haque and Sanjida Islam will do some literature review and give us a summary of their findings in the next meeting.
 * Rahnuna Alam, and Al Shahoriar will look into some management systems for inspiration.
-* Akif Yaseen Karim Will learn more about the programming language and frameworks.
+* Akif Yaseen Karim Will learn more about documentation tools, the programming language and frameworks.
