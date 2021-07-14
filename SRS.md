@@ -2,8 +2,8 @@ Software Requirements Specification
                                for 
                        Virtual Shop
 
-Prepared by                                                Submitted to
-1. Akif Yaseen Karim – 1721349642                                          Md. Musfique Anwar
+Prepared by                                                Submitted to Md. Musfique Anwar
+1. Akif Yaseen Karim – 1721349642                                         
 2. Al shahoriar - 1813199642
 3. Raahnuma Aam - 1821717042
 4. Sanjida Islam – 1821911042
