@@ -18,7 +18,7 @@ Submission date: 7th July, 2021
 
 
 
-Contents
+# Contents
 
 Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
 1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
@@ -40,7 +40,7 @@ Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
 
-Revision History:
+# Revision History:
 
 Revision	Date	Author	Description 
 
@@ -60,17 +60,17 @@ Revision	Date	Author	Description
 
 
 
-Chapter - 1
-Introduction
+# Chapter - 1
+* Introduction
 Modern era is the era of technology. Here everything is becoming technology based day by day which is making our lives easier and simpler. Technology is even creating opportunity to shop from our homes. Online shopping can erase trouble of going to shops. More specifically, during this ongoing pandemic, sometimes it is next to impossible to go to the shops to get daily necessary things. Virtual shops can help to fulfill the necessity from home. So, virtual shops can play a vital role to reach people’s necessity mitigating trouble. The project that we are building, is going to help to build a virtual shop.
-1.1 Purpose
+* 1.1 Purpose
 This Virtual Super Shop Management System (VSMS) is built on the idea of customers placing supermarket orders with providers. This web application can connect customers and owners (sellers) on a broad platform with a less hassle and thus customers can buy their necessary products from the comfort of their own homes, saving time and making life easier and at the same place owners (sellers/providers) can also continue their business smoothly at any given situation rather it be pandemic or anything. The purpose of this VSMS is to create a web application through which customers, owners and deliverymen can create their own profile to order and deliver products; customers can see product categories, opening and closing time of the shop, can choose payment method, can cancel orders and also can rate the shop and deliverymen; owners can see availability of any products, can modify the shop anytime, can see orders; deliverymen can accept or cancel orders easily and many more. Moreover the purpose is to create a platform which will make virtual shopping easier and systematic. Customers can get a variety of options before ordering a product. Also owners (sellers/providers) will also be able continue their business with approximately more sales through this web application. As a result, owners (sellers/providers) will be able to reach a larger number of customers, and customers will be able to access a large number of stores from anywhere using this platform.
-1.2 Intended Audience
+* 1.2 Intended Audience
 •	Consumers
 •	Shop owners/Suppliers
 •	Deliverymen
 
-1.3 Intended Use
+* 1.3 Intended Use
 This VSMS has a pretty broad audience as it will connect many departments of the E-Commerce sector.
 • Consumers:
 Firstly, we have the consumers, people who are going to be purchasing the various products that will be available. The VSMS allows consumers to purchase products from the convenience of their homes. This is especially useful for people who are reluctant to step out of their houses during the pandemic.
@@ -78,7 +78,7 @@ Firstly, we have the consumers, people who are going to be purchasing the variou
 Next, we have the suppliers/shop owners, these are the people who already own physical shops, and are planning to extend their reach to a wider audience by using our system. These owners will create a supplier profile and will be able to sell their products through the VSMS. This is extremely beneficial for owners who only want to maintain their businesses virtually and will allow them to save a lot of costs.
 • Deliverymen:
 We have also created a profile option for Deliverymen. Deliverymen will be able to keep account of all the products that they need to deliver and all the necessary customer information.  
-1.4 Product Scope 
+* 1.4 Product Scope 
 This Virtual Shop Management System (VSMS) application is basically made so that people can shop their necessary products online from home. It is a platform that allows diverse products to sell more effectively. People will not need to step out from their homes to get products amidst this pandemic. Features of this application will ease up virtual shopping. 
 Benefits of this web application:
 1. Customers can view products easily and can purchase from there. Also they will get different types of products through one single application.
@@ -104,20 +104,20 @@ Goals:
 
 
 
-Chapter - 2
+* Chapter - 2
 Overall Description
 We are going to build a web application which will allow customers to buy their necessary products from home and will allow owners (sellers/providers) to sell their products. Thus it will be a common platform for service takers and service providers through which both of them can be benefited. This web application’s features will make ordering easier and also it will make it systematic and secured. 
 2.1 User Classes and Characteristics
 Three types of people can access in this software system:  owners, customers and deliveryman. In this system, the shop owner has access to the information about the shop and has the ability to edit it. The shop owner will be able to see the supermarket's current order requests and will be able to accept or cancel them, as well as view all order information. They will have full control over their product information, which means they will be able to delete a product if it’s out of stock or add new products. Customers can examine and update their personal information in addition to ordering product items online. They can see which orders are pending as well as those that have been received.
-2.2 User Needs
+* 2.2 User Needs
 In this corona pandemic situation, people have enough risk to go out. Sometimes government decides to lockdown the entire country. People have restrictions to go out but in every situation people have some demand on daily necessary thing. Thinking of people’s needs, we are primarily developing this web application as a solution to assist customers in conducting virtual shopping without having to leave their homes and people will get deliveries which will be fast and affordable. We take some survey’s that e-commerce software It takes a long time to deliver an order to a customer since a delivery man must first go to the store, purchase items, and then deliver the order, which appears to be a lengthy process that takes a long time. Since a result, we've developed a portable internet shopping system in which a vehicle carrying products will be stationed around the residential area, allowing clients to receive their orders faster than ever before, as the vehicle, which functions similarly to a shop, will arrive on the spot. First and foremost, customers should have a need for the information before consuming anything from the system. Our Web-application will include full information on the product, including pricing, availability, and the location of the real store. Searching for a Shop: Customers can search for a shop that is closer to them by entering their location. This will bring up all of the shop's details, including product availability. Customers can then place orders using their nearer shop personal id and product list. Customer information: The customer has access to his personal information. Orders received: Orders received by that customer up to this point will be displayed. Orders in progress: Until now, orders in progress have been displayed. Once the order has been completed, the order will be immediately shifted to the received order. Customer can update his or her information. Logout: The customer has the option to log out.
-2.3 Operating Environment
+* 2.3 Operating Environment
 Operating environment for the Virtual Shop Management System is as listed below:
 •	Operating system: Any kind of OS which supports browsing.
 •	Distributed database: MySQL.
 •	Back-end: Php.
 •	Front-end: HTML, CSS, JavaScript.
-2.4 Constraints:
+* 2.4 Constraints:
 • We have to develop the application in PHP.
 • The developed system must work in the client’s operating environment, which is Windows.
 • We have to finish the project within 2 and half months.
@@ -128,10 +128,10 @@ Operating environment for the Virtual Shop Management System is as listed below:
 
 
 
-Chapter - 3
-Requirements
+# Chapter - 3
+# Requirements
 
-3.1 Functional Requirements
+* 3.1 Functional Requirements
 
 1. As a customer, owner or deliveryman 
 I want to create an account or want to log in.
