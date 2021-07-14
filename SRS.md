@@ -1,6 +1,6 @@
 Software Requirements Specification
                                for 
-                       Virtual Shop
+                       Virtual Shop Management System 
 
 Prepared by                                                Submitted to Md. Musfique Anwar
 1. Akif Yaseen Karim – 1721349642                                         
