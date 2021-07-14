@@ -67,9 +67,9 @@ Modern era is the era of technology. Here everything is becoming technology base
 * 1.1 Purpose
 This Virtual Super Shop Management System (VSMS) is built on the idea of customers placing supermarket orders with providers. This web application can connect customers and owners (sellers) on a broad platform with a less hassle and thus customers can buy their necessary products from the comfort of their own homes, saving time and making life easier and at the same place owners (sellers/providers) can also continue their business smoothly at any given situation rather it be pandemic or anything. The purpose of this VSMS is to create a web application through which customers, owners and deliverymen can create their own profile to order and deliver products; customers can see product categories, opening and closing time of the shop, can choose payment method, can cancel orders and also can rate the shop and deliverymen; owners can see availability of any products, can modify the shop anytime, can see orders; deliverymen can accept or cancel orders easily and many more. Moreover the purpose is to create a platform which will make virtual shopping easier and systematic. Customers can get a variety of options before ordering a product. Also owners (sellers/providers) will also be able continue their business with approximately more sales through this web application. As a result, owners (sellers/providers) will be able to reach a larger number of customers, and customers will be able to access a large number of stores from anywhere using this platform.
 * 1.2 Intended Audience
-* Developers
-• Project Testers
-• Marketing Department
+  * Developers
+  *  Project Testers
+  *  Marketing Department
 
 * 1.3 Intended Use
 
