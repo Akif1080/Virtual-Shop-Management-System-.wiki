@@ -1,14 +1,14 @@
 # Meeting Agenda
 
-Date : 5-december-2020,
+Date : 14 July, 2021
 
 # Information Updates/Reminders
 
-• The next 1 weeks, we are going to work on a used case diagram, use case details and UI draft.
+• After Eid Vacation, we are going to work on a used case diagram, use case details and UI draft.
 
 # Decisions Needed
 
-• Decision about the Coding Standard that the team will be using in the project. • Decision about the Documentation Tool that the team will use in the project.
+• No decisions required before Meeting 3
 
 # General Items
 
