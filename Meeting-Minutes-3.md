@@ -6,32 +6,23 @@ Unit testing tool “PhpUnit” is selected for the project.PHPUnit is a framewo
 #  Actions
 ##  Complete Coding for each function.
 
-Actions:	Allocated Team Members ->	Deadline
-Coding for ‘Admin info ‘ function:	NR ->	05-09-2021
+Akif Yaseen Karim
+1. Checkout and Confirm Orders
+2. Responsive Homepage(including Header and Footer)
+
+Al Shahoriar:
+1. Seller
+2. Add products
 		
-  		
-Coding for ‘After login admin‘ function	NR	05-09-2021
-Coding for ‘After login Customer ‘ function	FM	05-09-2021
-Coding for ‘After login Provider ‘ function	SM	05-09-2021
-		
-Coding for ‘Customer info ‘ function	FM	05-09-2021
-Coding for ‘Customer received order ‘ function	FM	05-09-2021
-Coding for ‘Customer running order ‘ function	FM	05-09-2021
-Coding for ‘Order done admin ‘ function	NR	05-09-2021
-Coding for ‘ Order done provider‘ function	SM	05-09-2021
-		
-Coding for ‘Order respect admin ‘ function	NR	05-09-2021
-Coding for ‘Order request provider‘ function	NR	05-09-2021
-Coding for ‘Press Order Customer ‘ function	FM	05-09-2021
-		
-Coding for ‘Provider info‘ function	SM	05-09-2021
-Coding for ‘reg request accepted ‘ function	SM	05-09-2021
-Coding for ‘Reg request admin ‘ function	NR	05-09-2021
-		
-Coding for ‘Search Near shop ‘ function	FM	05-09-2021
-Coding for ‘SignUp page customer ‘ function	FM	05-09-2021
-Coding for ‘Sign up Provider ‘ function	SM	05-09-2021
-		
-Coding for ‘Update info Customer‘ function	FM	05-09-2021
-Coding for ‘Update info Provider ‘ function	SM	05-09-2021
-Coding for ‘User info seeing by Providor ‘ function	NR	05-09-2021
+Adiba Haque:
+1. Products
+2. Deliveryman
+
+Raahnuma Alam:
+1. Registration forms and Process
+2. Log in form and Process
+
+Sanjida Islam:
+1. Cart
+2. Store and Categories
+
