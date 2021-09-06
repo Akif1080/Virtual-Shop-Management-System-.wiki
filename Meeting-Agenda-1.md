@@ -19,7 +19,7 @@
 * Decision about the programming language that the team will use in the project.
   * So, far we’ve decided to go with php, JavaScript and css. But we still need to study more and look for alternatives.
 * Decision about the frameworks that the team will use in the project.
-  * We’re going to go with Laravel.
+  * We’re not going to use any Frameworks.
 
 ***
 
