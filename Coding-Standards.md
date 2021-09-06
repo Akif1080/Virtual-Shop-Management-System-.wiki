@@ -14,12 +14,12 @@
 
 Closing PHP Tag: 
 
-•Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. 
+•Files containing only php code should always contain the closing PHP tag(?>).This prevents many of the elusive white screens of death. 
 
 # Comments
 
-For documentation comments we will use (/* /) format.
-Otherwise comment will be given by / ....*/
+For documentation comments we will use (//) format.
+Otherwise comment will be given by //
 
 # Indentation
 
@@ -70,5 +70,5 @@ Public function GET_DATA($name,$data)
 • Loop iterators should short, preferably a single character.
 For example: 
 $first_name 
-$Last_name 
+$last_name 
 For($i=0; $i<$max;$i++) 
