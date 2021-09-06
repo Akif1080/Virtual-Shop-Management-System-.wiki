@@ -23,13 +23,12 @@ Otherwise comment will be given by //
 
 # Indentation
 
-we will use 4 spaces and won't use any tab because different computers use different setting for tab.
+we will use tabs for indentation.
 Example:
-If($arg==true) 
+if($arg==true) 
 {
 ....//do something here
-}
-Else($arg===null)
+} else($arg===null)
 {
 ....//do something else here 
 }
@@ -48,7 +47,7 @@ File Naming Conventions:
 
 •Class names should not have underscores to separate words, and each word in the class name should begin with a capital letter. 
 For example: 
-Class UserCustomer 
+Class user-customer 
 { 
 } 
 
@@ -56,7 +55,7 @@ Class UserCustomer
 
 •Method should have underscores to separate words, and all letter will be a higher letter. 
 For example: 
-Class UserAdmin 
+Class user-admin 
 
 Public function GET_DATA($name,$data) 
 {
