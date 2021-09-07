@@ -35,9 +35,9 @@ if($arg==true)
 
 # Spacing
 
-Place a space between operators, assigments ("=") and their operands.
+No spacing between operators, assigments ("=") and their operands.
 Example:
-$x = ($a + $b) * $c / $d + foo();
+$x = ($a+$b)*$c/$d+foo();
 
 File Naming Conventions: 
 
