@@ -153,7 +153,7 @@ I want to see product categories.
 
 Confirmation
 •	There will be a “Product Category” option. Customer has to click on that.  After clicking on that, the customer will get an option named “Special Offers” which will show all the current available offers.
-•	The next option will be “Groceries”. Customer will get all the grocery items over there. Similarly there will be few more options and the customer will get related products by clicking on his preferred option. The options are: Fruits and Vegetables, Meat and Fish, Beverages, Home and Cleaning, Pest Control, Baby Care, Pet Care, Beauty Products.
+
 •	If the customer selects an item which is currently not available, then he will get a notification as: “Currently Out of Stock”.
 
 3. As a customer
@@ -201,7 +201,7 @@ I want to accept or cancel any order.
 
 Confirmation
 •	Deliveryman needs to click on “Accept” option to confirm that he is accepting to deliver the order at customer’s place.  He will get a confirmation message after accepting the order.
-•	Deliveryman needs to click on “Cancel” option to cancel any order that he accepted earlier. He will get a confirmation message after cancelling the order.
+•	Deliveryman needs to click on “Reject” option to cancel any order that he accepted earlier. He will get a confirmation message after cancelling the order.
 
 9. As a customer
 I want to cancel any order, I want to see my current order status, I want to see my order history, I want to rate the deliveryman or the shop. I also want to rate products and post my complaints about a product.
@@ -213,12 +213,11 @@ Confirmation
 •	Customer has to click on “Rate Shop” option to rate the shop and on “Rate Deliveryman” option to rate the deliveryman. He will have option to give one to five stars to rate.
 •	Customer has to click on “Rate Product” option, where the customer will have the option to give one to five stars to rate.
 
-10. As a Customer or deliveryman
-I want to know details of user or deliveryman.
+10. As a deliveryman
+I want to know details of user.
 
 Confirmation
-•	Customer has to click on “Deliveryman Details” to know about deliveryman’s details. There the customer will get to know the name and phone number of the deliveryman and will also get to contact the deliveryman if needed.
-•	Deliveryman has to click on “Customer Details” to know about customer’s details. There the deliveryman will get to know the customer’s name, address, phone number and will also get to contact the customer if needed. This is especially necessary as the deliveryman will be able to determine whether the location is suitable for them or not.
+•	Deliveryman can view “Order Details” to know about customer’s details. There the deliveryman will get to know the customer’s name, address, phone number and will also get to contact the customer if needed. This is especially necessary as the deliveryman will be able to determine whether the location is suitable for them or not.
 
 * 3.2 Non Functional Requirements
 Performance Requirements:
