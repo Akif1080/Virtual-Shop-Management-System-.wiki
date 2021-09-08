@@ -174,7 +174,7 @@ Confirmation
 •	Owner has to click on “Rating and Review of Customer” and “Rating and Review of Deliveryman” to see details of previous ratings and reviews of customers and deliverymen. 
 
 5. As an owner
-I want to add items, delete items and update features in my online shop.
+I want to add items, delete items.
 
 Confirmation
 •	Owner has to click on “Add Items” option to add new items in the online shop’s database.
@@ -204,12 +204,9 @@ Confirmation
 •	Deliveryman needs to click on “Reject” option to cancel any order that he accepted earlier. He will get a confirmation message after cancelling the order.
 
 9. As a customer
-I want to cancel any order, I want to see my current order status, I want to see my order history, I want to rate the deliveryman or the shop. I also want to rate products and post my complaints about a product.
+I want to rate the product or the shop. I also want to post my complaints about a product.
 
 Confirmation
-•	Customer has to click on “Cancel Order” option to cancel his order. He will get a confirmation mail after cancelling the order. 
-•	Customer has to click on “Order Status” option to see the current status of the order. He can see whether the shop has packed the order or not, whether the deliveryman picked up the product from the shop or not, also can see the current location of the deliveryman. 
-•	Customer has to click on “Order History” option to see his previous orders.
 •	Customer has to click on “Rate Shop” option to rate the shop and on “Rate Deliveryman” option to rate the deliveryman. He will have option to give one to five stars to rate.
 •	Customer has to click on “Rate Product” option, where the customer will have the option to give one to five stars to rate.
 
