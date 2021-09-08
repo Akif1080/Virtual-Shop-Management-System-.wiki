@@ -157,21 +157,17 @@ Confirmation
 •	If the customer selects an item which is currently not available, then he will get a notification as: “Currently Out of Stock”.
 
 3. As a customer
-I want to check opening and closing time of the online shop.
+I want to check Product details and leave a review.
 
 Confirmation
 •	Customer has to click on the “Shopping Timing” option. There will be three options: “Time Duration for Normal Days”, “Time Duration During Shutdown”, and “Time Duration on Holidays”. Customer has to click on option accordingly and will get to see opening and closing timing.
 
 
 4. As an owner
-I want to see availability of any product, due orders, order history, rating and review of customer and deliveryman.  
+I want to have subscribers to my shop. The customers will be able to subscribe for new offers. 
 
 Confirmation
-•	Owner has five options: availability of products, due orders, order history, rating and review of customer, rating and review of deliveryman.  
-•	Owner has to click on “Availability of Products” to see if any product is available or not. If any product is not available then there will be a red cross beside the product. 
-•	Owner has to click on “Due Orders” to see how many orders are currently due.
-•	Owner has to click on “Order History” to check all the previous orders and deliveries.
-•	Owner has to click on “Rating and Review of Customer” and “Rating and Review of Deliveryman” to see details of previous ratings and reviews of customers and deliverymen. 
+• Customers can subscribe for offers using email and sellers can view them in their profile.	 
 
 5. As an owner
 I want to add items, delete items.
@@ -182,13 +178,10 @@ Confirmation
 •	Owner has to click on “Update Features” option to update any feature for the online shop. 
 
 6. As a customer
-I want to choose my payment method.
+I want to Add and delete products on my cart.
 
 Confirmation
-•	Customer has to click on “Payment Method” option to get payment options.
-•	Customer will get three options: “Cash on Delivery”, “bKash”, “Credit or Debit Card”. Customer can choose their preferred option.
-•	Customer has to provide Phone Number, Pin Number and Total Amount to confirm payment through bKash. If any information is wrong then “Please Try Again” notification will pop up.
-•	Customer has to provide Card Number, Expiry Date of Card and CVC to pay through credit or debit card. If any information is incorrect then “Please Try Again” notification will pop up. 
+•	Customers can add items to their cart using "ADD to Cart". They can also delete items from their cart using the "Trash" icon. They can also change the quantity.
 
 7. As an owner
 I want to search for nearest delivery man.
