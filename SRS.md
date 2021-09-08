@@ -211,7 +211,9 @@ Confirmation
 
 11. As a Owner
 I want to make sure the checkout process is valid. That the credit card provided by the user is valid.
-
+ 
+As a Customer 
+I want the checkout process to be easy and automatically update my info. I also want to view all my cart items and the total amount.
 Confirmation
 •
 
