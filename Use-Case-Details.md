@@ -36,7 +36,7 @@ Scenario:
 1. Customer will see an option named “Product Category” where they will be able to see all categories of products.
 2. Customers will see an option for searching special offers.
 3. Customers will see an option for searching groceries.
-4. Customers will see options for searching Fruits and Vegetables, Meat and Fish, Beverages, Home and Cleaning, Pest Control, Baby Care, Pet Care, Beauty Products.
+4. Customers will see options for searching Electronics, Clothes, Furniture etc.
 5. Customers will get “Currently Out of Stock” notification for unavailable products.
 Exception:
 1. The server cannot control too many sever request at a time.
