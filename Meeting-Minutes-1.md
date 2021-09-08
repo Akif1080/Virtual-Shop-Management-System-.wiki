@@ -12,7 +12,7 @@
 # Decisions
 
 * PHP, HTML, CSS, JS Programming Language is selected for the project.
-* LARAVEL is selected as a FrameWork.
+* No FrameWork.
 
 ***
 
